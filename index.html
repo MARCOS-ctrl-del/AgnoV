@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgnoV | Fresh from Farm, Full of Charm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-overlay { background: rgba(0, 0, 0, 0.5); }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        
+        /* 🖼️ Horizontal Scroll Gallery */
+        .gallery-viewport {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            gap: 1.2rem;
+            padding: 20px 0;
+            scrollbar-width: none;
+        }
+        .gallery-viewport::-webkit-scrollbar { display: none; }
+        
+        .gallery-card {
+            flex: 0 0 85%;
+            scroll-snap-align: center;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        @media (min-width: 768px) {
+            .gallery-card { flex: 0 0 30%; }
+        }
+    </style>
+</head>
+<body class="bg-[#F9FAFB] text-[#111827]">
+
+    <!-- 📱 Sticky WhatsApp Button -->
+    <a href="https://wa.me/916371182522" class="fixed bottom-6 right-6 z-50 bg-[#25D366] p-4 rounded-full shadow-lg hover:scale-110 transition-transform">
+        <i data-lucide="message-circle" class="text-white w-8 h-8"></i>
+    </a>
+
+    <!-- 🏠 Navigation -->
+    <nav class="fixed w-full z-50 glass shadow-sm px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <img src="L1.jpg" alt="Logo" class="w-10 h-10 rounded-full">
+            <span class="text-2xl font-bold tracking-tighter text-[#2E7D32]">AgnoV</span>
+        </div>
+        <div class="hidden md:flex gap-8 font-medium">
+            <a href="#home" class="hover:text-[#1565C0] transition">Home</a>
+            <a href="#products" class="hover:text-[#1565C0] transition">Products</a>
+            <a href="#about" class="hover:text-[#1565C0] transition">About</a>
+            <a href="#contact" class="hover:text-[#1565C0] transition">Contact</a>
+        </div>
+        <a href="#order" class="bg-[#1565C0] text-white px-5 py-2 rounded font-bold hover:bg-blue-700 transition">Order Now</a>
+    </nav>
+
+    <!-- 1. Hero Section (AgnoV Main Entrance) -->
+    <section id="home" class="relative h-screen flex items-center justify-center text-center text-white">
+        <img src="TA1.jpg" alt="Farm Background" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 px-4 flex flex-col items-center">
+            <h1 class="text-7xl md:text-9xl font-black mb-2 tracking-tighter">AgnoV</h1>
+            <h2 class="text-xl md:text-3xl font-semibold mb-8 text-green-400 uppercase tracking-widest">Fresh from Farm, Full of Charm</h2>
+            <!-- White line removed from here to clean up the UI -->
+            <a href="#order" class="bg-[#1565C0] text-white px-14 py-4 rounded-full shadow-2xl text-lg font-bold hover:bg-blue-800 hover:scale-105 transition-all">Order Now</a>
+        </div>
+    </section>
+
+    <!-- 2. Products Section -->
+    <section id="products" class="py-20 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-16">Our Specialties</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition overflow-hidden group">
+                <img src="TB2.jpg" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" alt="Oyster Mushroom">
+                <div class="p-8">
+                    <h4 class="text-2xl font-bold mb-2">Oyster Mushroom</h4>
+                    <p class="text-gray-500 mb-4">Premium quality, protein-rich clusters.</p>
+                    <p class="text-[#1565C0] font-bold text-3xl">₹99/kg</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition overflow-hidden group">
+                <img src="TB3.jpg" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" alt="Button Mushroom">
+                <div class="p-8">
+                    <h4 class="text-2xl font-bold mb-2">Button Mushroom</h4>
+                    <p class="text-gray-500 mb-4">Classic taste, farm-fresh every morning.</p>
+                    <p class="text-[#1565C0] font-bold text-3xl">₹99/kg</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Us -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1">
+                <div class="relative">
+                    <img src="TD1.jpg" class="rounded-2xl shadow-xl w-4/5" alt="Farm Story">
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-4xl font-bold mb-6">Our Story</h2>
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">Started by three friends with a passion for agriculture, AgnoV is bringing modern, sustainable farming to the heart of Sundargarh. We believe in quality you can trust.</p>
+                <div class="flex items-center gap-4 text-[#2E7D32] font-bold text-xl">
+                    <span class="bg-green-100 p-2 rounded-full flex items-center justify-center"><i data-lucide="check"></i></span>
+                    Freshly Harvested Daily
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Farm Gallery (Horizontal Scroll) -->
+    <section class="py-20 bg-gray-50">
+        <h2 class="text-center text-3xl font-bold mb-12">Farm Moments</h2>
+        <div class="gallery-viewport px-6">
+            <div class="gallery-card"><img src="TG1.jpg" class="w-full h-80 object-cover" alt="Gallery 1"></div>
+            <div class="gallery-card"><img src="TG2.jpg" class="w-full h-80 object-cover" alt="Gallery 2"></div>
+            <div class="gallery-card"><img src="TG3.jpg" class="w-full h-80 object-cover" alt="Gallery 3"></div>
+            <div class="gallery-card"><img src="TG4.jpg" class="w-full h-80 object-cover" alt="Gallery 4"></div>
+            <div class="gallery-card"><img src="TG5.jpg" class="w-full h-80 object-cover" alt="Gallery 5"></div>
+        </div>
+    </section>
+
+    <!-- 5. Order Form -->
+    <section id="order" class="py-20 px-6 max-w-2xl mx-auto">
+        <div class="bg-white p-10 rounded-3xl shadow-2xl border-b-8 border-[#1565C0]">
+            <h2 class="text-3xl font-bold mb-8 text-center">Place Your Order</h2>
+            <form action="https://formspree.io/f/meenewga" method="POST" class="space-y-5">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <input type="text" name="name" placeholder="Your Name" required class="w-full p-4 bg-gray-50 border-none rounded-xl focus:ring-2 focus:ring-blue-500">
+                    <input type="tel" name="phone" placeholder="Phone Number" required class="w-full p-4 bg-gray-50 border-none rounded-xl focus:ring-2 focus:ring-blue-500">
+                </div>
+                <select name="product" class="w-full p-4 bg-gray-50 border-none rounded-xl focus:ring-2 focus:ring-blue-500">
+                    <option>Oyster Mushroom</option>
+                    <option>Button Mushroom</option>
+                    <option>Other Vegetables</option>
+                </select>
+                <input type="text" name="quantity" placeholder="Quantity (e.g. 2kg)" required class="w-full p-4 bg-gray-50 border-none rounded-xl focus:ring-2 focus:ring-blue-500">
+                <button type="submit" class="w-full bg-[#1565C0] text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition transform hover:-translate-y-1">Submit My Order</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. Dark Footer -->
+    <footer id="contact" class="bg-gray-950 text-white pt-20 pb-12 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+                <div class="flex flex-col items-center">
+                    <div class="w-12 h-12 bg-gray-900 flex items-center justify-center rounded-full mb-4 text-green-400">
+                        <i data-lucide="phone"></i>
+                    </div>
+                    <h5 class="text-lg font-bold mb-1">Call Us</h5>
+                    <p class="text-gray-400">6371182522</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-12 h-12 bg-gray-900 flex items-center justify-center rounded-full mb-4 text-blue-400">
+                        <i data-lucide="mail"></i>
+                    </div>
+                    <h5 class="text-lg font-bold mb-1">Email</h5>
+                    <p class="text-gray-400">nsomyaranjan480@gmail.com</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-12 h-12 bg-gray-900 flex items-center justify-center rounded-full mb-4 text-red-400">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <h5 class="text-lg font-bold mb-1">Visit</h5>
+                    <p class="text-gray-400">Sundargarh, Odisha</p>
+                </div>
+            </div>
+
+            <div class="w-full h-px bg-gray-800 mb-10"></div>
+
+            <div class="space-y-3">
+                <p class="text-xl font-bold tracking-tight">© 2026 AgnoV. Fresh from Farm, Full of Charm.</p>
+                <p class="text-gray-500 text-sm italic">Serving Sundargarh with Freshness & Trust.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
